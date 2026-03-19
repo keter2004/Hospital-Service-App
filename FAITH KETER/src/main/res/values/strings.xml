@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Hospital Service App</string>
+
+    <!-- Splash Screen -->
+    <string name="loading">Loading System...</string>
+
+    <!-- Login & Sign Up -->
+    <string name="login_header">Welcome Back</string>
+    <string name="email_hint">Enter Email</string>
+    <string name="password_hint">Enter Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_text">Don\'t have an account?</string>
+    <string name="signup_button">Create Account</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard_title">Pending Requests</string>
+    <string name="no_requests">No active requests found.</string>
+
+    <!-- Request Item Labels -->
+    <string name="label_service">Service:</string>
+    <string name="label_ward">Ward:</string>
+    <string name="label_bed">Bed:</string>
+
+    <!-- Toasts & Messages -->
+    <string name="error_invalid_login">Invalid Email or Password</string>
+    <string name="error_fields_empty">Please fill all fields</string>
+    <string name="success_registered">User registered successfully!</string>
+    <string name="request_submitted">Service request sent.</string>
+</resources>
